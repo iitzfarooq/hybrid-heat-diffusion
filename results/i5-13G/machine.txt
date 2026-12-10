@@ -1,0 +1,9 @@
+CPU          13th Gen Intel(R) Core(TM) i5-1335U
+cores        10 physical, 2 threads per core, 12 logical CPUs
+cache        L2 6.5 MiB (4 instances), L3 12 MiB (1 instance)
+memory       14.8 GiB total, 8.6 GiB available now
+OS           Ubuntu 26.04.1 LTS, kernel 7.0.0-44-generic
+gcc          15.2.0
+MPI          Open MPI v5.0.10
+governor     powersave
+load (1 min) 2.41 on 12 logical CPUs
